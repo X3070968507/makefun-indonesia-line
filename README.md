@@ -1,6 +1,7 @@
 # Indonesia in One Line
 
 [![make.fun · u-rainaaprilia-indonesia-in-one-line-13ce195d](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![make.fun rank](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/X3070968507/makefun-indonesia-line/rank.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d) [![make.fun reward](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/X3070968507/makefun-indonesia-line/reward.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d)
 
 One line promoting Indonesia to the world, written for the make.fun bounty "Indonesia in One Line" — judged head-to-head on how vivid the picture is, how persuasive the line is, and how badly the reader wants to visit.
 
